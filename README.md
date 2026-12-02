@@ -59,4 +59,4 @@ I'm particularly interested in Artificial Intelligence, Machine Learning, Data S
 ---
 
 ## 📊 GitHub Statistics
-[![](https://github-stats-extended.vercel.app/api/top-langs?username=Hasib55-bit&layout=compact&langs_count=10&disable_animations=true&theme=github_dark&hide_border=true&border_radius=0)](https://github.com/Hasib55-bit)[![](https://github-readme-streak-stats-eight.vercel.app?user=Hasib55-bit&theme=github_dark&hide_border=true&border_radius=0&card_width=395&card_height=180)](https://github.com/Hasib55-bit)
+[![](https://github-stats-extended.vercel.app/api/top-langs?username=Hasib55-bit&layout=compact&langs_count=10&disable_animations=true&theme=github_dark&hide_border=true&border_radius=0)](https://github.com/Hasib55-bit)[![GitHub Streak](https://github-readme-streak-stats-eight.vercel.app?user=%2FHasib55-bit&theme=dark&hide_border=true&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-stats)
